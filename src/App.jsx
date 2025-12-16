@@ -82,7 +82,7 @@ export default function App() {
 
         <div className="card">
           <h3>Mens & Womens wear</h3>
-          <img src="" />
+          <img src="https://images.hindustantimes.com/img/2022/12/22/550x309/istockphoto-1279108197-170667a_1671687926903_1671687937504_1671687937504.jpg" />
           <a>Shop more</a>
         </div>
 
